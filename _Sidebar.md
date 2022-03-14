@@ -6,6 +6,7 @@
 - [Demo](https://github.com/fredkeemhaus/FRONT/wiki/Demo)
 
 # 📄 기획서
+- [API 문서](https://documenter.getpostman.com/view/19548921/UVsJwn88)
 - [PPT](https://github.com/AIMdevdog/FRONT/wiki/PPT)
 - [Poster](https://github.com/AIMdevdog/FRONT/wiki/Poster)
 
